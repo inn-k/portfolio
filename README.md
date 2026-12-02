@@ -35,30 +35,8 @@ Portfolio personal de Ingrid K., estudiante de la Licenciatura en Ciberdefensa c
 
 Sitio estático desarrollado con HTML, CSS y JavaScript, publicado con GitHub Pages.
 
-## Estructura del repositorio
-
-```text
-.
-├── index.html
-├── README.md
-└── assets/
-    ├── documents/   # CV en PDF
-    ├── images/
-    ├── js/
-    └── style/
-```
-
-## Ejecución local
-
-```bash
-git clone https://github.com/inn-k/portfolio.git
-cd portfolio
-```
-
-Abrí `index.html` en el navegador; no requiere instalación ni dependencias.
-
 ## Contacto
 
 - GitHub: [inn-k](https://github.com/inn-k)
 - LinkedIn: [ingrid-k](https://www.linkedin.com/in/ingrid-k/)
-- Email: ingridkaufmannok@gmail.com
+- Email: [ingridkaufmannok@gmail.com](mailto:ingridkaufmannok@gmail.com)
